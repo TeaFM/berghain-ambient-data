@@ -4,6 +4,7 @@
 	import EventList from '$lib/components/EventList.svelte';
 	import ArtistDetail from '$lib/components/ArtistDetail.svelte';
 	import Timeline from '$lib/components/Timeline.svelte';
+	import StatsView from '$lib/components/StatsView.svelte';
 </script>
 
 {#if $selectedArtistId !== null}
@@ -15,6 +16,5 @@
 {:else if $activeTab === 'events'}
 	<EventList />
 {:else if $activeTab === 'stats'}
-	<div class="section-title">Stats View</div>
-	<p class="body-text">The numbers behind the music</p>
+	<StatsView />
 {/if}
