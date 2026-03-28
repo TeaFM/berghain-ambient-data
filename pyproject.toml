@@ -1,0 +1,12 @@
+[project]
+name = "berghain-ambient-data"
+version = "0.1.0"
+description = "Collect every artist that has played at Berghain via Resident Advisor"
+requires-python = ">=3.11"
+dependencies = [
+    "playwright>=1.40.0",
+    "beautifulsoup4>=4.12.0",
+]
+
+[project.scripts]
+scrape = "berghain.scraper:main"
