@@ -1,0 +1,36 @@
+export const colors = {
+  light: {
+    background: '#FAFAFA',
+    surface: '#FFFFFF',
+    surfaceElevated: '#FFFFFF',
+    textPrimary: '#0A0A0A',
+    textSecondary: '#5A5A5A',
+    textTertiary: '#9A9A9A',
+    accent: '#E00000',
+    separator: '#E0E0E0',
+    timelineTrack: '#D0D0D0',
+    timelineMark: '#0A0A0A',
+    timelineMarkDim: '#C0C0C0',
+    graphNode: '#0A0A0A',
+    graphEdgeStrong: '#0A0A0A',
+    graphEdgeWeak: '#D0D0D0',
+  },
+  dark: {
+    background: '#0A0A0A',
+    surface: '#141414',
+    surfaceElevated: '#1C1C1C',
+    textPrimary: '#F0F0F0',
+    textSecondary: '#808080',
+    textTertiary: '#4A4A4A',
+    accent: '#FF1A1A',
+    separator: '#2A2A2A',
+    timelineTrack: '#2A2A2A',
+    timelineMark: '#F0F0F0',
+    timelineMarkDim: '#333333',
+    graphNode: '#F0F0F0',
+    graphEdgeStrong: '#F0F0F0',
+    graphEdgeWeak: '#2A2A2A',
+  },
+} as const;
+
+export type ColorTheme = typeof colors.light;

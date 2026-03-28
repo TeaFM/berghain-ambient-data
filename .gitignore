@@ -4,3 +4,8 @@ __pycache__/
 *.db
 *.csv
 .crawl4ai/
+
+# SvelteKit
+web/node_modules/
+web/build/
+web/.svelte-kit/

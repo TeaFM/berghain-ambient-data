@@ -1,0 +1,123 @@
+/* ============================================
+   Berghain Ambient Data — Global Styles
+   Kraftwerk-monochrome design system
+   ============================================ */
+
+/* --- Color Tokens (Light) --- */
+:root {
+  --color-background: #FAFAFA;
+  --color-surface: #FFFFFF;
+  --color-surface-elevated: #FFFFFF;
+  --color-text-primary: #0A0A0A;
+  --color-text-secondary: #5A5A5A;
+  --color-text-tertiary: #9A9A9A;
+  --color-accent: #E00000;
+  --color-separator: #E0E0E0;
+  --color-timeline-track: #D0D0D0;
+  --color-timeline-mark: #0A0A0A;
+  --color-timeline-mark-dim: #C0C0C0;
+  --color-graph-node: #0A0A0A;
+  --color-graph-edge-strong: #0A0A0A;
+  --color-graph-edge-weak: #D0D0D0;
+}
+
+/* --- Color Tokens (Dark) --- */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-background: #0A0A0A;
+    --color-surface: #141414;
+    --color-surface-elevated: #1C1C1C;
+    --color-text-primary: #F0F0F0;
+    --color-text-secondary: #808080;
+    --color-text-tertiary: #4A4A4A;
+    --color-accent: #FF1A1A;
+    --color-separator: #2A2A2A;
+    --color-timeline-track: #2A2A2A;
+    --color-timeline-mark: #F0F0F0;
+    --color-timeline-mark-dim: #333333;
+    --color-graph-node: #F0F0F0;
+    --color-graph-edge-strong: #F0F0F0;
+    --color-graph-edge-weak: #2A2A2A;
+  }
+}
+
+/* --- Base Reset --- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-text-primary);
+  font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', system-ui, sans-serif;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* --- Typography --- */
+.hero-title {
+  font-weight: 300;
+  font-size: 48px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  line-height: 1.1;
+}
+
+.section-title {
+  font-weight: 400;
+  font-size: 20px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  line-height: 1.3;
+}
+
+.card-title {
+  font-weight: 500;
+  font-size: 17px;
+  letter-spacing: 0.01em;
+  line-height: 1.4;
+}
+
+.body-text {
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.caption {
+  font-weight: 400;
+  font-size: 12px;
+  letter-spacing: 0.03em;
+  line-height: 1.4;
+  color: var(--color-text-secondary);
+}
+
+.mono {
+  font-family: 'SF Mono', ui-monospace, monospace;
+  font-weight: 300;
+  font-size: 13px;
+  letter-spacing: 0.02em;
+}
+
+/* --- Spacing Utilities --- */
+.gap-xs { gap: 4px; }
+.gap-sm { gap: 8px; }
+.gap-md { gap: 16px; }
+.gap-lg { gap: 24px; }
+.gap-xl { gap: 32px; }
+.gap-xxl { gap: 48px; }
+
+/* --- Separator --- */
+.separator {
+  height: 0.5px;
+  background: var(--color-separator);
+  border: none;
+  width: 100%;
+}
