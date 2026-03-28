@@ -32,9 +32,10 @@
 			.map(([label, value]) => ({ label, value }));
 	});
 
-	// Top 20 most booked
+	// Top 20 most booked (sort defensively — JSON may not be pre-sorted)
 	const top20 = $derived(
-		artists
+		[...artists]
+			.sort((a, b) => b.gigs - a.gigs)
 			.slice(0, 20)
 			.map((a) => ({ label: a.name, value: a.gigs }))
 	);

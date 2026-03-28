@@ -101,7 +101,14 @@
 	}
 
 	function markWidth(): number {
-		return currentTransform.k > 5 ? 3 : 2;
+		if (currentTransform.k > 10) return 3;
+		if (currentTransform.k > 3) return 2;
+		return 1;
+	}
+
+	function markOpacity(): number {
+		if (currentTransform.k > 3) return 0.9;
+		return 0.6;
 	}
 
 	function isCancelled(name: string): boolean {
@@ -174,6 +181,7 @@
 							width={markWidth()}
 							height={markHeight(event.type)}
 							fill={fillForEvent(event)}
+							opacity={markOpacity()}
 							class="event-mark"
 							role="button"
 							tabindex="-1"
