@@ -151,6 +151,7 @@
 				{@const cancelled = isCancelled(event.name)}
 				{#if cx >= margin.left - 10 && cx <= width - margin.right + 10}
 					{#if cancelled}
+						<!-- svelte-ignore a11y_click_events_have_key_events -->
 						<rect
 							x={cx}
 							y={markY(event.type)}
@@ -166,6 +167,7 @@
 							onclick={(e) => handleEventClick(event, e)}
 						/>
 					{:else}
+						<!-- svelte-ignore a11y_click_events_have_key_events -->
 						<rect
 							x={cx}
 							y={markY(event.type)}
