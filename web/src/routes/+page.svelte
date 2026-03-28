@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { activeTab, selectedArtistId, appData } from '$lib/stores';
+	import ArtistList from '$lib/components/ArtistList.svelte';
 </script>
 
 {#if $selectedArtistId !== null}
@@ -8,8 +9,7 @@
 	<div class="section-title">Timeline View</div>
 	<p class="body-text">2,665 events across 20 years</p>
 {:else if $activeTab === 'artists'}
-	<div class="section-title">Artists View</div>
-	<p class="body-text">4,357 unique artists</p>
+	<ArtistList />
 {:else if $activeTab === 'events'}
 	<div class="section-title">Events View</div>
 	<p class="body-text">Every event since 2006</p>
