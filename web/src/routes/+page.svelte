@@ -2,10 +2,11 @@
 	import { activeTab, selectedArtistId, appData } from '$lib/stores';
 	import ArtistList from '$lib/components/ArtistList.svelte';
 	import EventList from '$lib/components/EventList.svelte';
+	import ArtistDetail from '$lib/components/ArtistDetail.svelte';
 </script>
 
 {#if $selectedArtistId !== null}
-	<div class="section-title">Artist Detail (coming soon)</div>
+	<ArtistDetail />
 {:else if $activeTab === 'timeline'}
 	<div class="section-title">Timeline View</div>
 	<p class="body-text">2,665 events across 20 years</p>
